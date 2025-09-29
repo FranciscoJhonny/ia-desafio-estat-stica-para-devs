@@ -10,5 +10,4 @@ Este repositório contém a solução do exercício proposto no módulo de **Est
 
 ---
 
-## 📂 Estrutura do Projeto
 

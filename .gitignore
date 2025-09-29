@@ -1,0 +1,54 @@
+# Arquivos de build .NET
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Arquivos temporários do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Arquivos do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtual Python
+.env/
+.venv/
+env/
+venv/
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Node (caso use em outro projeto)
+node_modules/
+# Ambientes virtuais
+ml_env/
+venv/
+.env/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
